@@ -2,6 +2,6 @@
 
 First read Bismillah
 
-## Learn More
+## End
 
 End, Alhamdulillah
